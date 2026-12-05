@@ -24,7 +24,7 @@ exactly **8 legal moves**:
 Running BFS from `a1` to `h8` returns a path of **6 moves**:
 
 ```text
-a1 → b3 → a5 → b7 → d6 → f7 → h8
+a1 → b3 → a5 → b7 → d8 → f7 → h8
 ```
 
 ## Requirements
